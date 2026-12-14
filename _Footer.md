@@ -1,0 +1,1 @@
+[fnx-ca-certs](https://github.com/froonix/fnx-ca-certs/wiki) wiki
