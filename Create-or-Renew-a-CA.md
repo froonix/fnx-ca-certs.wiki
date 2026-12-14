@@ -3,12 +3,12 @@
 
 1. Build a new CA. (e.g. with `easyrsa`)
 2. Save the new CA cert in `certs` directory.
-3. Build the package with a new version and publish it.
+3. [Build the package][1] with a new version and publish it.
 4. Wait until all clients are using the updated package.
 5. Issue and roll out server/client certificates using the new CA.
 6. As soon as no old certificates are in use anymore:
    - Delete the old CA from `certs` directory.
-   - Update `debian/changelog`, rebuild and publish.
+   - Update `debian/changelog`, [rebuild][1] and publish.
    - Remove old CA from existing Firefox profiles.
 
 > [!IMPORTANT]
@@ -22,3 +22,5 @@ cd example
 editor pki/vars
 /usr/share/easy-rsa/easyrsa --req-cn="Froonix Example CA $(date --utc +%Y)" build-ca
 ```
+
+[1]: https://github.com/froonix/fnx-ca-certs/wiki/Package-Building
