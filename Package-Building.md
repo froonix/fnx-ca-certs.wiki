@@ -1,3 +1,7 @@
+> [!TIP]
+> Add `.N` after the `YYYY.MM.DD` version string if you need multiple releases per day.
+> Add `~testN` (or similar suffixes) for pre-release test builds.
+
 ```bash
 dch -v "$(date --utc +%Y.%m.%d)"
 dch -r
