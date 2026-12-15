@@ -8,7 +8,7 @@
 5. Issue and roll out server/client certificates using the new CA.
 6. As soon as no old certificates are in use anymore:
    - Delete the old CA from `certs` directory.
-   - Update `debian/changelog` and `debian/NEWS`.
+   - Update `debian/changelog` and `debian/fnx-ca-certs.NEWS`.
    - [Rebuild][1] the package and publish it in the repo.
    - Remove old CA from existing Firefox profiles.
 
