@@ -1,6 +1,3 @@
-> [!TIP]
-> Build in the VM using the oldest supported Debian version.
-
 ```bash
 dch -v "$(date --utc +%Y.%m.%d)"
 dch -r
